@@ -28,15 +28,21 @@ network_engine: Optional[RoadNetworkEngine] = None
 roads_geojson_cache: Optional[Dict[str, Any]] = None
 
 
-@asynccontextmanager
-async def lifespan(app: FastAPI):
+def ensure_app_ready():
     global network_engine, roads_geojson_cache
     ensure_db_initialized()
-    network_engine = RoadNetworkEngine()
-    roads_path = os.path.join(DATA_DIR, "jaringan_jalan_waykanan.geojson")
-    if os.path.exists(roads_path):
-        with open(roads_path, "r", encoding="utf-8") as f:
-            roads_geojson_cache = json.load(f)
+    if network_engine is None:
+        network_engine = RoadNetworkEngine()
+    if roads_geojson_cache is None:
+        roads_path = os.path.join(DATA_DIR, "jaringan_jalan_waykanan.geojson")
+        if os.path.exists(roads_path):
+            with open(roads_path, "r", encoding="utf-8") as f:
+                roads_geojson_cache = json.load(f)
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    ensure_app_ready()
     yield
 
 
@@ -45,6 +51,13 @@ app = FastAPI(
     version="1.0.0",
     lifespan=lifespan,
 )
+
+
+@app.middleware("http")
+async def lazy_init_middleware(request, call_next):
+    if network_engine is None or roads_geojson_cache is None:
+        ensure_app_ready()
+    return await call_next(request)
 
 app.add_middleware(
     CORSMiddleware,

@@ -1,11 +1,18 @@
 """Database connection and initialization helpers (SQLite + SQL schema/seed)."""
 import os
+import shutil
 import sqlite3
 from contextlib import contextmanager
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB_DIR = os.path.join(ROOT_DIR, "database")
-DB_PATH = os.environ.get("SIG_DB_PATH", os.path.join(DB_DIR, "sig_waykanan.db"))
+DEFAULT_DB_PATH = os.path.join(DB_DIR, "sig_waykanan.db")
+if os.environ.get("SIG_DB_PATH"):
+    DB_PATH = os.environ["SIG_DB_PATH"]
+elif os.environ.get("VERCEL") or not os.access(DB_DIR, os.W_OK):
+    DB_PATH = "/tmp/sig_waykanan.db"
+else:
+    DB_PATH = DEFAULT_DB_PATH
 SCHEMA_PATH = os.path.join(DB_DIR, "schema.sql")
 SEED_PATH = os.path.join(DB_DIR, "seed.sql")
 
@@ -50,7 +57,10 @@ def ensure_db_initialized():
             conn.close()
 
     if need_init:
-        reset_to_baseline()
+        if DB_PATH != DEFAULT_DB_PATH and os.path.exists(DEFAULT_DB_PATH):
+            shutil.copy2(DEFAULT_DB_PATH, DB_PATH)
+        else:
+            reset_to_baseline()
 
 
 def reset_to_baseline():
