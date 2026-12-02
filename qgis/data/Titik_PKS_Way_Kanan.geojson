@@ -1,0 +1,195 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id_pks": "PKS-01",
+        "nama_pks": "PT Waykanan Sawitindo Mas",
+        "kecamatan": "Blambangan Umpu",
+        "kap_ton_j": 45,
+        "sumber": "PZ Cussons Mill List (ID 0538) & Google Maps",
+        "longitude": 104.422056,
+        "latitude": -4.446306
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.422056,
+          -4.446306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_pks": "PKS-02",
+        "nama_pks": "PT Palm Lampung Persada",
+        "kecamatan": "Bumi Agung",
+        "kap_ton_j": 45,
+        "sumber": "PZ Cussons Mill List (ID 0533) & Google Maps",
+        "longitude": 104.599806,
+        "latitude": -4.372722
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.599806,
+          -4.372722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_pks": "PKS-03",
+        "nama_pks": "PT Pesona Sawit Makmur",
+        "kecamatan": "Blambangan Umpu",
+        "kap_ton_j": 45,
+        "sumber": "Digitasi Citra Satelit Google Maps",
+        "longitude": 104.476074,
+        "latitude": -4.525674
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.476074,
+          -4.525674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_pks": "PKS-04",
+        "nama_pks": "PT Paramitra Mulia Langgeng",
+        "kecamatan": "Negara Batin",
+        "kap_ton_j": 45,
+        "sumber": "Digitasi Citra Satelit & Referensi Industri",
+        "longitude": 104.792,
+        "latitude": -4.415
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.792,
+          -4.415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_pks": "PKS-05",
+        "nama_pks": "PT Adi Karya Gemilang",
+        "kecamatan": "Baradatu",
+        "kap_ton_j": 45,
+        "sumber": "Digitasi Citra Satelit & Referensi Industri",
+        "longitude": 104.512,
+        "latitude": -4.685
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.512,
+          -4.685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_pks": "PKS-06",
+        "nama_pks": "PT Bumi Madu Mandiri",
+        "kecamatan": "Way Tuba",
+        "kap_ton_j": 30,
+        "sumber": "Digitasi Citra Satelit & Referensi Industri",
+        "longitude": 104.385,
+        "latitude": -4.421
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.385,
+          -4.421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_pks": "PKS-07",
+        "nama_pks": "PT Bangun Nusa Indah Lampung",
+        "kecamatan": "Negara Batin",
+        "kap_ton_j": 60,
+        "sumber": "Digitasi Citra Satelit & Referensi Industri",
+        "longitude": 104.895,
+        "latitude": -4.325
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.895,
+          -4.325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_pks": "PKS-08",
+        "nama_pks": "PKS Kasui Sawit Mandiri",
+        "kecamatan": "Kasui",
+        "kap_ton_j": 30,
+        "sumber": "Digitasi Citra Satelit & Referensi Industri",
+        "longitude": 104.425,
+        "latitude": -4.735
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.425,
+          -4.735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_pks": "PKS-09",
+        "nama_pks": "PKS Bahuga Pratama Sawit",
+        "kecamatan": "Bahuga",
+        "kap_ton_j": 30,
+        "sumber": "Digitasi Citra Satelit & Referensi Industri",
+        "longitude": 104.665,
+        "latitude": -4.312
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.665,
+          -4.312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_pks": "PKS-10",
+        "nama_pks": "PKS Negeri Agung Sawit Lestari",
+        "kecamatan": "Negeri Agung",
+        "kap_ton_j": 30,
+        "sumber": "Digitasi Citra Satelit & Referensi Industri",
+        "longitude": 104.672,
+        "latitude": -4.545
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.672,
+          -4.545
+        ]
+      }
+    }
+  ]
+}

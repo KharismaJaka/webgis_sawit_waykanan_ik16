@@ -1,0 +1,2555 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BLA-01",
+        "kecamatan": "Blambangan Umpu",
+        "luas_blok_ha": 1597.74,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.50214,
+          -4.37511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BLA-02",
+        "kecamatan": "Blambangan Umpu",
+        "luas_blok_ha": 443.05,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.412892,
+          -4.558725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BLA-03",
+        "kecamatan": "Blambangan Umpu",
+        "luas_blok_ha": 242.39,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.445636,
+          -4.404754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BLA-04",
+        "kecamatan": "Blambangan Umpu",
+        "luas_blok_ha": 232.36,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.361554,
+          -4.473026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BLA-05",
+        "kecamatan": "Blambangan Umpu",
+        "luas_blok_ha": 203.7,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.408715,
+          -4.495754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BLA-06",
+        "kecamatan": "Blambangan Umpu",
+        "luas_blok_ha": 110.8,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.426951,
+          -4.409021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BLA-07",
+        "kecamatan": "Blambangan Umpu",
+        "luas_blok_ha": 85.23,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.580428,
+          -4.411492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BLA-08",
+        "kecamatan": "Blambangan Umpu",
+        "luas_blok_ha": 65.79,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.513638,
+          -4.564115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BLA-09",
+        "kecamatan": "Blambangan Umpu",
+        "luas_blok_ha": 64.74,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.435305,
+          -4.406371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BLA-10",
+        "kecamatan": "Blambangan Umpu",
+        "luas_blok_ha": 63.87,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.491719,
+          -4.484031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-KAS-01",
+        "kecamatan": "Kasui",
+        "luas_blok_ha": 34.3,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.428748,
+          -4.664996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-KAS-02",
+        "kecamatan": "Kasui",
+        "luas_blok_ha": 26.82,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.432251,
+          -4.675686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-KAS-03",
+        "kecamatan": "Kasui",
+        "luas_blok_ha": 17.08,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.362676,
+          -4.712023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-KAS-04",
+        "kecamatan": "Kasui",
+        "luas_blok_ha": 15.47,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.422055,
+          -4.665445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-KAS-05",
+        "kecamatan": "Kasui",
+        "luas_blok_ha": 12.55,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.465219,
+          -4.722264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-KAS-06",
+        "kecamatan": "Kasui",
+        "luas_blok_ha": 11.95,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.429062,
+          -4.657989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-KAS-07",
+        "kecamatan": "Kasui",
+        "luas_blok_ha": 10.21,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.435665,
+          -4.671015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-KAS-08",
+        "kecamatan": "Kasui",
+        "luas_blok_ha": 8.92,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.367168,
+          -4.683052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-KAS-09",
+        "kecamatan": "Kasui",
+        "luas_blok_ha": 7.26,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.4221,
+          -4.691362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-KAS-10",
+        "kecamatan": "Kasui",
+        "luas_blok_ha": 6.79,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.436563,
+          -4.715212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAN-01",
+        "kecamatan": "Banjit",
+        "luas_blok_ha": 25.47,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.466252,
+          -4.815554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAN-02",
+        "kecamatan": "Banjit",
+        "luas_blok_ha": 14.37,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.500882,
+          -4.804864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAN-03",
+        "kecamatan": "Banjit",
+        "luas_blok_ha": 12.99,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.534165,
+          -4.843491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAN-04",
+        "kecamatan": "Banjit",
+        "luas_blok_ha": 11.65,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.474157,
+          -4.793276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAN-05",
+        "kecamatan": "Banjit",
+        "luas_blok_ha": 8.31,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.476538,
+          -4.814386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAN-06",
+        "kecamatan": "Banjit",
+        "luas_blok_ha": 7.69,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.533042,
+          -4.889171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAN-07",
+        "kecamatan": "Banjit",
+        "luas_blok_ha": 6.0,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.473708,
+          -4.783439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAN-08",
+        "kecamatan": "Banjit",
+        "luas_blok_ha": 5.99,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.522666,
+          -4.877178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAN-09",
+        "kecamatan": "Banjit",
+        "luas_blok_ha": 5.91,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.519747,
+          -4.846366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAN-10",
+        "kecamatan": "Banjit",
+        "luas_blok_ha": 5.71,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.467959,
+          -4.839539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAR-01",
+        "kecamatan": "Baradatu",
+        "luas_blok_ha": 95.53,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.527652,
+          -4.672722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAR-02",
+        "kecamatan": "Baradatu",
+        "luas_blok_ha": 39.35,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.508967,
+          -4.773064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAR-03",
+        "kecamatan": "Baradatu",
+        "luas_blok_ha": 30.93,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.562552,
+          -4.748809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAR-04",
+        "kecamatan": "Baradatu",
+        "luas_blok_ha": 18.94,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.529269,
+          -4.653408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAR-05",
+        "kecamatan": "Baradatu",
+        "luas_blok_ha": 18.24,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.534659,
+          -4.664817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAR-06",
+        "kecamatan": "Baradatu",
+        "luas_blok_ha": 15.96,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.568885,
+          -4.67362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAR-07",
+        "kecamatan": "Baradatu",
+        "luas_blok_ha": 11.63,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.564213,
+          -4.665805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAR-08",
+        "kecamatan": "Baradatu",
+        "luas_blok_ha": 11.04,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.515704,
+          -4.723791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAR-09",
+        "kecamatan": "Baradatu",
+        "luas_blok_ha": 10.56,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.537578,
+          -4.777241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAR-10",
+        "kecamatan": "Baradatu",
+        "luas_blok_ha": 9.95,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.535198,
+          -4.775399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAH-01",
+        "kecamatan": "Bahuga",
+        "luas_blok_ha": 420.55,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.673314,
+          -4.304682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAH-02",
+        "kecamatan": "Bahuga",
+        "luas_blok_ha": 157.92,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.630958,
+          -4.346229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAH-03",
+        "kecamatan": "Bahuga",
+        "luas_blok_ha": 151.99,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.653686,
+          -4.264527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAH-04",
+        "kecamatan": "Bahuga",
+        "luas_blok_ha": 86.81,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.637157,
+          -4.373223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAH-05",
+        "kecamatan": "Bahuga",
+        "luas_blok_ha": 68.85,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.634507,
+          -4.30028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAH-06",
+        "kecamatan": "Bahuga",
+        "luas_blok_ha": 47.58,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.661321,
+          -4.330553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAH-07",
+        "kecamatan": "Bahuga",
+        "luas_blok_ha": 40.14,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.638684,
+          -4.277014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAH-08",
+        "kecamatan": "Bahuga",
+        "luas_blok_ha": 36.85,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.625119,
+          -4.322738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAH-09",
+        "kecamatan": "Bahuga",
+        "luas_blok_ha": 31.46,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.641963,
+          -4.328308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BAH-10",
+        "kecamatan": "Bahuga",
+        "luas_blok_ha": 28.39,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.631587,
+          -4.31371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-PAK-01",
+        "kecamatan": "Pakuan Ratu",
+        "luas_blok_ha": 1222.26,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.740508,
+          -4.379961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-PAK-02",
+        "kecamatan": "Pakuan Ratu",
+        "luas_blok_ha": 533.81,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.719353,
+          -4.36442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-PAK-03",
+        "kecamatan": "Pakuan Ratu",
+        "luas_blok_ha": 486.3,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.681129,
+          -4.33792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-PAK-04",
+        "kecamatan": "Pakuan Ratu",
+        "luas_blok_ha": 464.45,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.689888,
+          -4.432153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-PAK-05",
+        "kecamatan": "Pakuan Ratu",
+        "luas_blok_ha": 368.35,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.727437,
+          -4.392896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-PAK-06",
+        "kecamatan": "Pakuan Ratu",
+        "luas_blok_ha": 326.65,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.764044,
+          -4.349328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-PAK-07",
+        "kecamatan": "Pakuan Ratu",
+        "luas_blok_ha": 300.94,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.647936,
+          -4.409336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-PAK-08",
+        "kecamatan": "Pakuan Ratu",
+        "luas_blok_ha": 154.29,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.725281,
+          -4.429727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-PAK-09",
+        "kecamatan": "Pakuan Ratu",
+        "luas_blok_ha": 142.98,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.77671,
+          -4.443651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-PAK-10",
+        "kecamatan": "Pakuan Ratu",
+        "luas_blok_ha": 128.75,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.706866,
+          -4.4176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-01",
+        "kecamatan": "Negeri Agung",
+        "luas_blok_ha": 130.06,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.635135,
+          -4.451916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-02",
+        "kecamatan": "Negeri Agung",
+        "luas_blok_ha": 94.17,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.607288,
+          -4.549383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-03",
+        "kecamatan": "Negeri Agung",
+        "luas_blok_ha": 66.69,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.612049,
+          -4.411177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-04",
+        "kecamatan": "Negeri Agung",
+        "luas_blok_ha": 57.34,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.643804,
+          -4.427661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-05",
+        "kecamatan": "Negeri Agung",
+        "luas_blok_ha": 55.22,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.601853,
+          -4.564744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-06",
+        "kecamatan": "Negeri Agung",
+        "luas_blok_ha": 42.34,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.635225,
+          -4.437543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-07",
+        "kecamatan": "Negeri Agung",
+        "luas_blok_ha": 27.06,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.620134,
+          -4.539322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-08",
+        "kecamatan": "Negeri Agung",
+        "luas_blok_ha": 24.74,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.604907,
+          -4.594568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-09",
+        "kecamatan": "Negeri Agung",
+        "luas_blok_ha": 23.75,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.674212,
+          -4.443966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-10",
+        "kecamatan": "Negeri Agung",
+        "luas_blok_ha": 21.73,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.610387,
+          -4.555941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-WAY-01",
+        "kecamatan": "Way Tuba",
+        "luas_blok_ha": 77.62,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.379295,
+          -4.443517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-WAY-02",
+        "kecamatan": "Way Tuba",
+        "luas_blok_ha": 21.84,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.423043,
+          -4.387596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-WAY-03",
+        "kecamatan": "Way Tuba",
+        "luas_blok_ha": 15.84,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.391198,
+          -4.459372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-WAY-04",
+        "kecamatan": "Way Tuba",
+        "luas_blok_ha": 15.74,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.416441,
+          -4.404799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-WAY-05",
+        "kecamatan": "Way Tuba",
+        "luas_blok_ha": 15.53,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.360476,
+          -4.482279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-WAY-06",
+        "kecamatan": "Way Tuba",
+        "luas_blok_ha": 13.37,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.344036,
+          -4.431659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-WAY-07",
+        "kecamatan": "Way Tuba",
+        "luas_blok_ha": 13.09,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.466252,
+          -4.384587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-WAY-08",
+        "kecamatan": "Way Tuba",
+        "luas_blok_ha": 11.81,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.403864,
+          -4.405653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-WAY-09",
+        "kecamatan": "Way Tuba",
+        "luas_blok_ha": 10.66,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.419585,
+          -4.371561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-WAY-10",
+        "kecamatan": "Way Tuba",
+        "luas_blok_ha": 10.0,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.388773,
+          -4.449041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-REB-01",
+        "kecamatan": "Rebang Tangkas",
+        "luas_blok_ha": 671.66,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.375028,
+          -4.63607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-REB-02",
+        "kecamatan": "Rebang Tangkas",
+        "luas_blok_ha": 127.43,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.324768,
+          -4.646311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-REB-03",
+        "kecamatan": "Rebang Tangkas",
+        "luas_blok_ha": 85.62,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.368785,
+          -4.663918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-REB-04",
+        "kecamatan": "Rebang Tangkas",
+        "luas_blok_ha": 85.12,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.348348,
+          -4.660954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-REB-05",
+        "kecamatan": "Rebang Tangkas",
+        "luas_blok_ha": 73.45,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.358859,
+          -4.635531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-REB-06",
+        "kecamatan": "Rebang Tangkas",
+        "luas_blok_ha": 49.82,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.38482,
+          -4.612265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-REB-07",
+        "kecamatan": "Rebang Tangkas",
+        "luas_blok_ha": 46.03,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.388278,
+          -4.676764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-REB-08",
+        "kecamatan": "Rebang Tangkas",
+        "luas_blok_ha": 38.23,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.369459,
+          -4.619002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-REB-09",
+        "kecamatan": "Rebang Tangkas",
+        "luas_blok_ha": 31.09,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.345743,
+          -4.650174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-REB-10",
+        "kecamatan": "Rebang Tangkas",
+        "luas_blok_ha": 25.13,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.36591,
+          -4.651611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-GUN-01",
+        "kecamatan": "Gunung Labuhan",
+        "luas_blok_ha": 28.83,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.616091,
+          -4.810164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-GUN-02",
+        "kecamatan": "Gunung Labuhan",
+        "luas_blok_ha": 17.87,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.550739,
+          -4.793051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-GUN-03",
+        "kecamatan": "Gunung Labuhan",
+        "luas_blok_ha": 17.45,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.624086,
+          -4.791524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-GUN-04",
+        "kecamatan": "Gunung Labuhan",
+        "luas_blok_ha": 17.21,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.607467,
+          -4.8147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-GUN-05",
+        "kecamatan": "Gunung Labuhan",
+        "luas_blok_ha": 15.94,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.608905,
+          -4.824267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-GUN-06",
+        "kecamatan": "Gunung Labuhan",
+        "luas_blok_ha": 15.74,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.597451,
+          -4.749168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-GUN-07",
+        "kecamatan": "Gunung Labuhan",
+        "luas_blok_ha": 15.62,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.58995,
+          -4.813128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-GUN-08",
+        "kecamatan": "Gunung Labuhan",
+        "luas_blok_ha": 14.52,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.578856,
+          -4.798935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-GUN-09",
+        "kecamatan": "Gunung Labuhan",
+        "luas_blok_ha": 13.97,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.598888,
+          -4.76453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-GUN-10",
+        "kecamatan": "Gunung Labuhan",
+        "luas_blok_ha": 13.21,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.58492,
+          -4.716425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-01",
+        "kecamatan": "Negara Batin",
+        "luas_blok_ha": 1161.39,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.784974,
+          -4.422451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-02",
+        "kecamatan": "Negara Batin",
+        "luas_blok_ha": 311.74,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.966883,
+          -4.360737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-03",
+        "kecamatan": "Negara Batin",
+        "luas_blok_ha": 206.09,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.940473,
+          -4.32175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-04",
+        "kecamatan": "Negara Batin",
+        "luas_blok_ha": 143.79,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.848845,
+          -4.415085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-05",
+        "kecamatan": "Negara Batin",
+        "luas_blok_ha": 129.82,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.877097,
+          -4.438261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-06",
+        "kecamatan": "Negara Batin",
+        "luas_blok_ha": 127.45,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.985389,
+          -4.323187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-07",
+        "kecamatan": "Negara Batin",
+        "luas_blok_ha": 124.14,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.887787,
+          -4.314159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-08",
+        "kecamatan": "Negara Batin",
+        "luas_blok_ha": 100.46,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.871797,
+          -4.362309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-09",
+        "kecamatan": "Negara Batin",
+        "luas_blok_ha": 99.24,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.827195,
+          -4.403676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-10",
+        "kecamatan": "Negara Batin",
+        "luas_blok_ha": 85.02,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.848216,
+          -4.344387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-01",
+        "kecamatan": "Negeri Besar",
+        "luas_blok_ha": 216.96,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.948737,
+          -4.438082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-02",
+        "kecamatan": "Negeri Besar",
+        "luas_blok_ha": 158.54,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.93661,
+          -4.431614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-03",
+        "kecamatan": "Negeri Besar",
+        "luas_blok_ha": 92.49,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.905933,
+          -4.445538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-04",
+        "kecamatan": "Negeri Besar",
+        "luas_blok_ha": 76.65,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.929019,
+          -4.444999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-05",
+        "kecamatan": "Negeri Besar",
+        "luas_blok_ha": 72.14,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.980403,
+          -4.420475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-06",
+        "kecamatan": "Negeri Besar",
+        "luas_blok_ha": 65.44,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.988398,
+          -4.406731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-07",
+        "kecamatan": "Negeri Besar",
+        "luas_blok_ha": 63.09,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.959023,
+          -4.394019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-08",
+        "kecamatan": "Negeri Besar",
+        "luas_blok_ha": 59.97,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.969444,
+          -4.432782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-09",
+        "kecamatan": "Negeri Besar",
+        "luas_blok_ha": 59.31,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.996303,
+          -4.440956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-NEG-10",
+        "kecamatan": "Negeri Besar",
+        "luas_blok_ha": 50.89,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.995809,
+          -4.426853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUA-01",
+        "kecamatan": "Buay Bahuga",
+        "luas_blok_ha": 130.22,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.545978,
+          -4.28986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUA-02",
+        "kecamatan": "Buay Bahuga",
+        "luas_blok_ha": 71.3,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.509506,
+          -4.287524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUA-03",
+        "kecamatan": "Buay Bahuga",
+        "luas_blok_ha": 69.72,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.573152,
+          -4.297855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUA-04",
+        "kecamatan": "Buay Bahuga",
+        "luas_blok_ha": 67.83,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.561923,
+          -4.304817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUA-05",
+        "kecamatan": "Buay Bahuga",
+        "luas_blok_ha": 35.36,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.538791,
+          -4.323861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUA-06",
+        "kecamatan": "Buay Bahuga",
+        "luas_blok_ha": 21.25,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.558195,
+          -4.275577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUA-07",
+        "kecamatan": "Buay Bahuga",
+        "luas_blok_ha": 21.1,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.54755,
+          -4.27396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUA-08",
+        "kecamatan": "Buay Bahuga",
+        "luas_blok_ha": 20.8,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.551233,
+          -4.27351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUA-09",
+        "kecamatan": "Buay Bahuga",
+        "luas_blok_ha": 19.95,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.538836,
+          -4.280158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUA-10",
+        "kecamatan": "Buay Bahuga",
+        "luas_blok_ha": 17.0,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.559632,
+          -4.279574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUM-01",
+        "kecamatan": "Bumi Agung",
+        "luas_blok_ha": 895.18,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.568885,
+          -4.397119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUM-02",
+        "kecamatan": "Bumi Agung",
+        "luas_blok_ha": 696.75,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.553074,
+          -4.34277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUM-03",
+        "kecamatan": "Bumi Agung",
+        "luas_blok_ha": 662.68,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.485207,
+          -4.319504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUM-04",
+        "kecamatan": "Bumi Agung",
+        "luas_blok_ha": 547.87,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.55797,
+          -4.322558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUM-05",
+        "kecamatan": "Bumi Agung",
+        "luas_blok_ha": 371.93,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.55541,
+          -4.371786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUM-06",
+        "kecamatan": "Bumi Agung",
+        "luas_blok_ha": 297.57,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.503577,
+          -4.314204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUM-07",
+        "kecamatan": "Bumi Agung",
+        "luas_blok_ha": 288.69,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.47007,
+          -4.349149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUM-08",
+        "kecamatan": "Bumi Agung",
+        "luas_blok_ha": 211.95,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.618741,
+          -4.356515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUM-09",
+        "kecamatan": "Bumi Agung",
+        "luas_blok_ha": 129.61,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.522397,
+          -4.356155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-BUM-10",
+        "kecamatan": "Bumi Agung",
+        "luas_blok_ha": 123.63,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.578631,
+          -4.385171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-UMP-01",
+        "kecamatan": "Umpu Semenguk",
+        "luas_blok_ha": 32.81,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.397845,
+          -4.613343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-UMP-02",
+        "kecamatan": "Umpu Semenguk",
+        "luas_blok_ha": 23.69,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.419854,
+          -4.58846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-UMP-03",
+        "kecamatan": "Umpu Semenguk",
+        "luas_blok_ha": 21.66,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.41415,
+          -4.588639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-UMP-04",
+        "kecamatan": "Umpu Semenguk",
+        "luas_blok_ha": 21.06,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.426771,
+          -4.587022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-UMP-05",
+        "kecamatan": "Umpu Semenguk",
+        "luas_blok_ha": 17.71,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.508698,
+          -4.68696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-UMP-06",
+        "kecamatan": "Umpu Semenguk",
+        "luas_blok_ha": 15.13,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.418731,
+          -4.595467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-UMP-07",
+        "kecamatan": "Umpu Semenguk",
+        "luas_blok_ha": 13.67,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.408356,
+          -4.601306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-UMP-08",
+        "kecamatan": "Umpu Semenguk",
+        "luas_blok_ha": 10.74,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.57405,
+          -4.596455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-UMP-09",
+        "kecamatan": "Umpu Semenguk",
+        "luas_blok_ha": 9.63,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.461177,
+          -4.670566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_kebun": "KSR-UMP-10",
+        "kecamatan": "Umpu Semenguk",
+        "luas_blok_ha": 8.79,
+        "tahun_data": 2024,
+        "sumber": "The TreeMap / Descals et al. (2024)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.455877,
+          -4.641011
+        ]
+      }
+    }
+  ]
+}
