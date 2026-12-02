@@ -1,0 +1,139 @@
+{
+  "periode": "2026-06",
+  "sumber": "CHIRPS v3.0 (UCSB) & Rekap Berita Lokal Juni 2026",
+  "is_simulasi": false,
+  "curah_hujan": [
+    {
+      "kecamatan": "Bahuga",
+      "curah_hujan_mm": 54.16
+    },
+    {
+      "kecamatan": "Banjit",
+      "curah_hujan_mm": 130.71
+    },
+    {
+      "kecamatan": "Baradatu",
+      "curah_hujan_mm": 112.6
+    },
+    {
+      "kecamatan": "Blambangan Umpu",
+      "curah_hujan_mm": 70.01
+    },
+    {
+      "kecamatan": "Buay Bahuga",
+      "curah_hujan_mm": 55.21
+    },
+    {
+      "kecamatan": "Bumi Agung",
+      "curah_hujan_mm": 55.34
+    },
+    {
+      "kecamatan": "Gunung Labuhan",
+      "curah_hujan_mm": 117.99
+    },
+    {
+      "kecamatan": "Kasui",
+      "curah_hujan_mm": 120.3
+    },
+    {
+      "kecamatan": "Negara Batin",
+      "curah_hujan_mm": 56.97
+    },
+    {
+      "kecamatan": "Negeri Agung",
+      "curah_hujan_mm": 77.12
+    },
+    {
+      "kecamatan": "Negeri Besar",
+      "curah_hujan_mm": 65.75
+    },
+    {
+      "kecamatan": "Pakuan Ratu",
+      "curah_hujan_mm": 59.49
+    },
+    {
+      "kecamatan": "Rebang Tangkas",
+      "curah_hujan_mm": 96.67
+    },
+    {
+      "kecamatan": "Umpu Semenguk",
+      "curah_hujan_mm": 83.62
+    },
+    {
+      "kecamatan": "Way Tuba",
+      "curah_hujan_mm": 67.45
+    }
+  ],
+  "laporan_jalan_rusak": [
+    {
+      "periode": "2026-06",
+      "lokasi": "Jalinsum SP3 Kampung Umpu Kencana",
+      "kecamatan": "Blambangan Umpu",
+      "status_jalan": "Jalan Nasional",
+      "kondisi": "Lubang bekas galian perbaikan di Jalinsum dibiarkan menganga, memicu rentetan kecelakaan pengendara motor",
+      "tingkat_keparahan": "Sedang",
+      "tanggal_berita": "18 September 2026",
+      "media": "Liputan6.com",
+      "judul_berita": "Lubang Bekas Perbaikan Jalan di Way Kanan Picu Kecelakaan",
+      "link_berita": "https://www.liputan6.com/regional/read/8294813/lubang-bekas-perbaikan-jalan-di-way-kanan-picu-kecelakaan",
+      "longitude": 104.474006,
+      "latitude": -4.502044
+    },
+    {
+      "periode": "2026-06",
+      "lokasi": "Jalan Poros Desa Karangan",
+      "kecamatan": "Bumi Agung",
+      "status_jalan": "Jalan Kabupaten",
+      "kondisi": "Rusak bertahun-tahun berlubang dan licin rawan kecelakaan anak sekolah, warga gotong royong swadaya menimbun",
+      "tingkat_keparahan": "Sedang",
+      "tanggal_berita": "04 Agustus 2026",
+      "media": "Liputan6.com",
+      "judul_berita": "Dua Kali Ganti Presiden, Jalan Rusak Lampung Tidak Tersentuh Perbaikan",
+      "link_berita": "https://www.liputan6.com/regional/read/8261773/dua-kali-ganti-presiden-jalan-rusak-lampung-tidak-tersentuh-perbaikan",
+      "longitude": 104.606595,
+      "latitude": -4.335084
+    },
+    {
+      "periode": "2026-06",
+      "lokasi": "Ruas Kasui Pasar (Donomulyo - Simpang Banjit)",
+      "kecamatan": "Kasui",
+      "status_jalan": "Jalan Kabupaten",
+      "kondisi": "Rusak parah sepanjang 2 km berlubang dan berbatu, truk hasil bumi tersangkut, warga patungan Rp 8 juta cor beton mandiri",
+      "tingkat_keparahan": "Berat",
+      "tanggal_berita": "22 Juli 2026",
+      "media": "IDN Times Lampung",
+      "judul_berita": "Lelah Menunggu, Warga Way Kanan Pilih Patungan Swadaya Cor Jalan Rusak",
+      "link_berita": "https://lampung.idntimes.com/news/lampung/lelah-menunggu-warga-way-kanan-pilih-patungan-swadaya-cor-jalan-rusak-00-5h6fh-q29n2s",
+      "longitude": 104.461356,
+      "latitude": -4.708741
+    },
+    {
+      "periode": "2026-06",
+      "lokasi": "Jalan Poros Kampung Rebang Tinggi",
+      "kecamatan": "Banjit",
+      "status_jalan": "Jalan Poros Desa",
+      "kondisi": "Jalan berlubang parah menghambat mobilitas hasil perkebunan, 500 orang gabungan TNI dan warga gotong royong perbaikan",
+      "tingkat_keparahan": "Berat",
+      "tanggal_berita": "16 Juli 2026",
+      "media": "RRI Way Kanan",
+      "judul_berita": "500 Personel dan Warga Perbaiki Jalan Rusak di Banjit",
+      "link_berita": "https://rri.co.id/waykanan/regional/2574955/500-personel-dan-warga-perbaiki-jalan-rusak-di-banjit",
+      "longitude": 104.46548,
+      "latitude": -4.779157
+    },
+    {
+      "periode": "2026-06",
+      "lokasi": "Jalan Poros Kampung Bali Sadhar Utara",
+      "kecamatan": "Banjit",
+      "status_jalan": "Jalan Poros Desa",
+      "kondisi": "Rusak berlubang dan licin saat musim hujan, dilakukan aksi gotong royong penimbunan bersama Polsek Banjit dan TNI",
+      "tingkat_keparahan": "Sedang",
+      "tanggal_berita": "23 Juni 2026",
+      "media": "JAPOS.co",
+      "judul_berita": "Polsek Banjit Bersama Pemkab Way Kanan dan TNI Gotong Royong Timbun Jalan Rusak",
+      "link_berita": "https://www.japos.co/2026/06/23/polsek-banjit-bersama-pemkab-way-kanan-dan-tni-gotong-royong-timbun-jalan-rusak/",
+      "longitude": 104.494608,
+      "latitude": -4.759012
+    }
+  ]
+}

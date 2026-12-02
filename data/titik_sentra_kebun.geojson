@@ -1,0 +1,1621 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-01-01",
+        "kecamatan": "Blambangan Umpu",
+        "lon": 104.447808,
+        "lat": -4.554373
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.4478077724207,
+          -4.5543726784432605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-01-02",
+        "kecamatan": "Blambangan Umpu",
+        "lon": 104.450586,
+        "lat": -4.548771
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.45058593902664,
+          -4.548771440400636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-01-03",
+        "kecamatan": "Blambangan Umpu",
+        "lon": 104.482749,
+        "lat": -4.534488
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.48274906392172,
+          -4.534487907571209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-01-04",
+        "kecamatan": "Blambangan Umpu",
+        "lon": 104.569341,
+        "lat": -4.533102
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.56934106342398,
+          -4.533101725936228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-01-05",
+        "kecamatan": "Blambangan Umpu",
+        "lon": 104.519357,
+        "lat": -4.499009
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.51935681411459,
+          -4.499009262223454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-01-06",
+        "kecamatan": "Blambangan Umpu",
+        "lon": 104.506652,
+        "lat": -4.470682
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.50665202595981,
+          -4.470682315877248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-01-07",
+        "kecamatan": "Blambangan Umpu",
+        "lon": 104.50384,
+        "lat": -4.471155
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.50384010990291,
+          -4.471155147210839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-01-08",
+        "kecamatan": "Blambangan Umpu",
+        "lon": 104.512712,
+        "lat": -4.469111
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.51271240093732,
+          -4.469110785235661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-02-01",
+        "kecamatan": "Kasui",
+        "lon": 104.420684,
+        "lat": -4.774774
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.42068366028893,
+          -4.774774435468758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-02-02",
+        "kecamatan": "Kasui",
+        "lon": 104.45138,
+        "lat": -4.744679
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.45138031242232,
+          -4.74467887070977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-02-03",
+        "kecamatan": "Kasui",
+        "lon": 104.450404,
+        "lat": -4.714387
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.45040403364227,
+          -4.714386516446598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-02-04",
+        "kecamatan": "Kasui",
+        "lon": 104.453774,
+        "lat": -4.713834
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.45377440839978,
+          -4.713834028053643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-02-05",
+        "kecamatan": "Kasui",
+        "lon": 104.455634,
+        "lat": -4.712647
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.45563403933579,
+          -4.71264681828266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-02-06",
+        "kecamatan": "Kasui",
+        "lon": 104.452216,
+        "lat": -4.712542
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.45221609531694,
+          -4.71254167516537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-02-07",
+        "kecamatan": "Kasui",
+        "lon": 104.45055,
+        "lat": -4.711743
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.45055039899617,
+          -4.71174275435874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-02-08",
+        "kecamatan": "Kasui",
+        "lon": 104.425638,
+        "lat": -4.705955
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.42563770282092,
+          -4.705954565748794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-03-01",
+        "kecamatan": "Banjit",
+        "lon": 104.489893,
+        "lat": -4.764154
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.48989324363085,
+          -4.764154279568708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-03-02",
+        "kecamatan": "Banjit",
+        "lon": 104.480201,
+        "lat": -4.823825
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.48020074324153,
+          -4.8238245562689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-03-03",
+        "kecamatan": "Banjit",
+        "lon": 104.477103,
+        "lat": -4.850977
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.47710278707882,
+          -4.850976516750109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-03-04",
+        "kecamatan": "Banjit",
+        "lon": 104.482094,
+        "lat": -4.800989
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.4820941535775,
+          -4.800988951779585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-03-05",
+        "kecamatan": "Banjit",
+        "lon": 104.514662,
+        "lat": -4.78842
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.51466174157643,
+          -4.788419727993913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-03-06",
+        "kecamatan": "Banjit",
+        "lon": 104.494082,
+        "lat": -4.756163
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.49408234270639,
+          -4.756162691477014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-03-07",
+        "kecamatan": "Banjit",
+        "lon": 104.491461,
+        "lat": -4.741544
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.4914609984008,
+          -4.741543901707647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-03-08",
+        "kecamatan": "Banjit",
+        "lon": 104.497062,
+        "lat": -4.740267
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.49706231050371,
+          -4.740266546666342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-04-01",
+        "kecamatan": "Baradatu",
+        "lon": 104.51065,
+        "lat": -4.78287
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.51065008030382,
+          -4.7828701582605815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-04-02",
+        "kecamatan": "Baradatu",
+        "lon": 104.519961,
+        "lat": -4.779922
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.51996092811804,
+          -4.779922103800325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-04-03",
+        "kecamatan": "Baradatu",
+        "lon": 104.51842,
+        "lat": -4.779247
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5184197991264,
+          -4.7792473022034825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-04-04",
+        "kecamatan": "Baradatu",
+        "lon": 104.515603,
+        "lat": -4.77255
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.51560294160996,
+          -4.772549560730398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-04-05",
+        "kecamatan": "Baradatu",
+        "lon": 104.514482,
+        "lat": -4.769502
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.51448232921973,
+          -4.7695015423403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-04-06",
+        "kecamatan": "Baradatu",
+        "lon": 104.556125,
+        "lat": -4.759061
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.55612503658645,
+          -4.759061268219591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-04-07",
+        "kecamatan": "Baradatu",
+        "lon": 104.503452,
+        "lat": -4.762969
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.50345205069902,
+          -4.762969092500791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-04-08",
+        "kecamatan": "Baradatu",
+        "lon": 104.554854,
+        "lat": -4.718536
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5548542848798,
+          -4.718536221142011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-05-01",
+        "kecamatan": "Bahuga",
+        "lon": 104.645709,
+        "lat": -4.342788
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.64570851979539,
+          -4.342787531968171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-05-02",
+        "kecamatan": "Bahuga",
+        "lon": 104.636758,
+        "lat": -4.318663
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.63675775782899,
+          -4.318663070444322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-05-03",
+        "kecamatan": "Bahuga",
+        "lon": 104.613014,
+        "lat": -4.265645
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.61301447899056,
+          -4.265644796759148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-05-04",
+        "kecamatan": "Bahuga",
+        "lon": 104.605401,
+        "lat": -4.260722
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.60540061331808,
+          -4.260721839270349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-05-05",
+        "kecamatan": "Bahuga",
+        "lon": 104.607087,
+        "lat": -4.258343
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.60708678078124,
+          -4.258342965701935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-05-06",
+        "kecamatan": "Bahuga",
+        "lon": 104.610049,
+        "lat": -4.254881
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.61004917189616,
+          -4.25488107044275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-05-07",
+        "kecamatan": "Bahuga",
+        "lon": 104.598211,
+        "lat": -4.240829
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5982114831416,
+          -4.240828868439053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-05-08",
+        "kecamatan": "Bahuga",
+        "lon": 104.606445,
+        "lat": -4.235038
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.60644463398201,
+          -4.235038144296941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-06-01",
+        "kecamatan": "Pakuan Ratu",
+        "lon": 104.814027,
+        "lat": -4.504251
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.81402670710708,
+          -4.504251241069167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-06-02",
+        "kecamatan": "Pakuan Ratu",
+        "lon": 104.821282,
+        "lat": -4.503238
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.82128213331514,
+          -4.503237642800774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-06-03",
+        "kecamatan": "Pakuan Ratu",
+        "lon": 104.822516,
+        "lat": -4.503666
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.82251600526368,
+          -4.503665596011336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-06-04",
+        "kecamatan": "Pakuan Ratu",
+        "lon": 104.690074,
+        "lat": -4.469679
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.6900742297184,
+          -4.469678583355637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-06-05",
+        "kecamatan": "Pakuan Ratu",
+        "lon": 104.725188,
+        "lat": -4.458193
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.72518844997863,
+          -4.458192968533706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-06-06",
+        "kecamatan": "Pakuan Ratu",
+        "lon": 104.74709,
+        "lat": -4.45307
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.7470897718128,
+          -4.453069729819193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-06-07",
+        "kecamatan": "Pakuan Ratu",
+        "lon": 104.747825,
+        "lat": -4.443082
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.74782519231833,
+          -4.443082198042456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-06-08",
+        "kecamatan": "Pakuan Ratu",
+        "lon": 104.769261,
+        "lat": -4.427014
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.76926140734729,
+          -4.427014335150474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-07-01",
+        "kecamatan": "Negeri Agung",
+        "lon": 104.641767,
+        "lat": -4.614243
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.64176705713969,
+          -4.614242671708142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-07-02",
+        "kecamatan": "Negeri Agung",
+        "lon": 104.638188,
+        "lat": -4.608309
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.63818835514144,
+          -4.608308553494152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-07-03",
+        "kecamatan": "Negeri Agung",
+        "lon": 104.706915,
+        "lat": -4.530377
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.70691467933771,
+          -4.53037732788418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-07-04",
+        "kecamatan": "Negeri Agung",
+        "lon": 104.709652,
+        "lat": -4.52844
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.70965165195841,
+          -4.528440201789145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-07-05",
+        "kecamatan": "Negeri Agung",
+        "lon": 104.707392,
+        "lat": -4.526781
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.7073924926671,
+          -4.5267808685074735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-07-06",
+        "kecamatan": "Negeri Agung",
+        "lon": 104.664166,
+        "lat": -4.526023
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.66416619594528,
+          -4.5260234918229285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-07-07",
+        "kecamatan": "Negeri Agung",
+        "lon": 104.678715,
+        "lat": -4.50268
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.6787146711493,
+          -4.502680370948116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-08-01",
+        "kecamatan": "Way Tuba",
+        "lon": 104.392343,
+        "lat": -4.413417
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.39234257692135,
+          -4.413417050262505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-08-02",
+        "kecamatan": "Way Tuba",
+        "lon": 104.441355,
+        "lat": -4.358334
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.44135529796428,
+          -4.358334012271281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-08-03",
+        "kecamatan": "Way Tuba",
+        "lon": 104.343462,
+        "lat": -4.591749
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.34346217470507,
+          -4.591749251746726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-08-04",
+        "kecamatan": "Way Tuba",
+        "lon": 104.321565,
+        "lat": -4.549931
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.32156493330271,
+          -4.549930873670334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-08-05",
+        "kecamatan": "Way Tuba",
+        "lon": 104.463935,
+        "lat": -4.380797
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.46393481336526,
+          -4.380796824250875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-09-01",
+        "kecamatan": "Rebang Tangkas",
+        "lon": 104.424672,
+        "lat": -4.645588
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.42467161527146,
+          -4.645587828920491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-09-02",
+        "kecamatan": "Rebang Tangkas",
+        "lon": 104.382589,
+        "lat": -4.603264
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.3825886092199,
+          -4.603264498087835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-09-03",
+        "kecamatan": "Rebang Tangkas",
+        "lon": 104.323834,
+        "lat": -4.691126
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.3238336586551,
+          -4.691126281499976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-10-01",
+        "kecamatan": "Gunung Labuhan",
+        "lon": 104.524632,
+        "lat": -4.812389
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.52463168479188,
+          -4.8123887143911475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-10-02",
+        "kecamatan": "Gunung Labuhan",
+        "lon": 104.602993,
+        "lat": -4.753215
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.60299335887335,
+          -4.753214785499949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-11-01",
+        "kecamatan": "Negara Batin",
+        "lon": 104.837566,
+        "lat": -4.407744
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.83756560487468,
+          -4.407743937711839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-11-02",
+        "kecamatan": "Negara Batin",
+        "lon": 104.800887,
+        "lat": -4.379283
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.80088743293501,
+          -4.379283050865514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-11-03",
+        "kecamatan": "Negara Batin",
+        "lon": 104.873168,
+        "lat": -4.338282
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.87316778650872,
+          -4.338282228752663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-11-04",
+        "kecamatan": "Negara Batin",
+        "lon": 104.863186,
+        "lat": -4.317215
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.86318615935858,
+          -4.317215045959373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-11-05",
+        "kecamatan": "Negara Batin",
+        "lon": 104.833806,
+        "lat": -4.316684
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.8338058362681,
+          -4.316683843392737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-11-06",
+        "kecamatan": "Negara Batin",
+        "lon": 104.863144,
+        "lat": -4.315807
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.863143567354,
+          -4.3158067737791095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-11-07",
+        "kecamatan": "Negara Batin",
+        "lon": 104.868569,
+        "lat": -4.315354
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.86856913636616,
+          -4.315354426311239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-11-08",
+        "kecamatan": "Negara Batin",
+        "lon": 104.968087,
+        "lat": -4.337253
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.96808680541004,
+          -4.337252800771091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-12-01",
+        "kecamatan": "Negeri Besar",
+        "lon": 104.871626,
+        "lat": -4.502788
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.87162572570884,
+          -4.502788495900832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-12-02",
+        "kecamatan": "Negeri Besar",
+        "lon": 104.913508,
+        "lat": -4.451373
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.91350842045563,
+          -4.451373126260828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-12-03",
+        "kecamatan": "Negeri Besar",
+        "lon": 104.922349,
+        "lat": -4.445802
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.9223488727521,
+          -4.445802011817585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-12-04",
+        "kecamatan": "Negeri Besar",
+        "lon": 104.919137,
+        "lat": -4.439283
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.9191371043176,
+          -4.4392833984550535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-12-05",
+        "kecamatan": "Negeri Besar",
+        "lon": 104.914599,
+        "lat": -4.439686
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.91459929954684,
+          -4.439685573625701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-12-06",
+        "kecamatan": "Negeri Besar",
+        "lon": 104.918389,
+        "lat": -4.436914
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.91838949798543,
+          -4.4369138178292555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-12-07",
+        "kecamatan": "Negeri Besar",
+        "lon": 104.89597,
+        "lat": -4.421235
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.89596992273052,
+          -4.421235354654989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-12-08",
+        "kecamatan": "Negeri Besar",
+        "lon": 104.893652,
+        "lat": -4.414276
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.89365155681746,
+          -4.414276263814147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-13-01",
+        "kecamatan": "Buay Bahuga",
+        "lon": 104.495872,
+        "lat": -4.316257
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.49587170018748,
+          -4.316257059113097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-13-02",
+        "kecamatan": "Buay Bahuga",
+        "lon": 104.569907,
+        "lat": -4.267099
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.56990702894048,
+          -4.267099034075912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-13-03",
+        "kecamatan": "Buay Bahuga",
+        "lon": 104.567403,
+        "lat": -4.261488
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.56740257173534,
+          -4.261488015405605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-13-04",
+        "kecamatan": "Buay Bahuga",
+        "lon": 104.610988,
+        "lat": -4.25079
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.61098763883335,
+          -4.2507903043833934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-13-05",
+        "kecamatan": "Buay Bahuga",
+        "lon": 104.532592,
+        "lat": -4.266917
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.53259229704084,
+          -4.266916806320293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-13-06",
+        "kecamatan": "Buay Bahuga",
+        "lon": 104.537219,
+        "lat": -4.264055
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.53721914293074,
+          -4.264055124353057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-13-07",
+        "kecamatan": "Buay Bahuga",
+        "lon": 104.542527,
+        "lat": -4.26209
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.54252683804395,
+          -4.262090335989169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-13-08",
+        "kecamatan": "Buay Bahuga",
+        "lon": 104.538402,
+        "lat": -4.261524
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5384020777243,
+          -4.2615243661366975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-14-01",
+        "kecamatan": "Bumi Agung",
+        "lon": 104.518041,
+        "lat": -4.369495
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.51804102189894,
+          -4.369494891750961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-14-02",
+        "kecamatan": "Bumi Agung",
+        "lon": 104.581027,
+        "lat": -4.34866
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.58102723965466,
+          -4.348659795592283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-14-03",
+        "kecamatan": "Bumi Agung",
+        "lon": 104.46364,
+        "lat": -4.34401
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.46364040792861,
+          -4.344010165244072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-14-04",
+        "kecamatan": "Bumi Agung",
+        "lon": 104.573014,
+        "lat": -4.337829
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.57301444866864,
+          -4.337829071149125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-14-05",
+        "kecamatan": "Bumi Agung",
+        "lon": 104.455436,
+        "lat": -4.333045
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.45543602188312,
+          -4.3330448773427435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-14-06",
+        "kecamatan": "Bumi Agung",
+        "lon": 104.611799,
+        "lat": -4.328531
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.61179926234621,
+          -4.328530742695042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-14-07",
+        "kecamatan": "Bumi Agung",
+        "lon": 104.503433,
+        "lat": -4.324027
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.50343349900828,
+          -4.324026668755123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-14-08",
+        "kecamatan": "Bumi Agung",
+        "lon": 104.578137,
+        "lat": -4.320307
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.57813723355937,
+          -4.320307220344134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-15-01",
+        "kecamatan": "Umpu Semenguk",
+        "lon": 104.573497,
+        "lat": -4.630234
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.57349748907373,
+          -4.630234463973137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-15-02",
+        "kecamatan": "Umpu Semenguk",
+        "lon": 104.458527,
+        "lat": -4.617723
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.4585270051573,
+          -4.617722742723334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-15-03",
+        "kecamatan": "Umpu Semenguk",
+        "lon": 104.459589,
+        "lat": -4.61595
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.45958869717687,
+          -4.615950328806686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id_sentra": "KB-15-04",
+        "kecamatan": "Umpu Semenguk",
+        "lon": 104.523271,
+        "lat": -4.609557
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.52327081084348,
+          -4.6095568628686765
+        ]
+      }
+    }
+  ]
+}

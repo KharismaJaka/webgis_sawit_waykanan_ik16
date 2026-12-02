@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebGIS IK-16 | Analisis Waktu Tempuh TBS Kelapa Sawit Kab. Way Kanan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <!-- TOP NAVBAR -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">IK-16</div>
+      <div>
+        <h1>WebGIS Sawit Way Kanan</h1>
+        <p class="subtitle">Analisis Waktu Tempuh Pengangkutan TBS Kebun Rakyat ke PKS (Berbasis Kelas Jalan &amp; Iklim Dinamis)</p>
+      </div>
+    </div>
+
+    <div class="map-mode-switcher" title="Pilih 5 Peta Wajib (P1–P5)">
+      <button class="mode-btn" data-mode="P1">P1 Lokasi</button>
+      <button class="mode-btn" data-mode="P2">P2 Jalan &amp; PKS</button>
+      <button class="mode-btn" data-mode="P3">P3 Luas Sawit</button>
+      <button class="mode-btn active" data-mode="P4">P4 Waktu Tempuh</button>
+      <button class="mode-btn" data-mode="P5">P5 Hujan Dinamis</button>
+    </div>
+
+    <div class="topbar-actions">
+      <button id="btn-open-demo" class="btn btn-primary">+ Input Periode Baru</button>
+      <button id="btn-open-gallery" class="btn btn-outline">Peta Layout (P1–P5)</button>
+      <button id="btn-reset-baseline" class="btn btn-ghost" title="Reset database ke baseline 5 periode (Jan–Mei 2026)">Reset 5 Periode</button>
+    </div>
+  </header>
+
+  <!-- MAIN WORKSPACE -->
+  <div class="workspace">
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-tabs">
+        <button class="tab-btn active" data-tab="tab-layers">Layer</button>
+        <button class="tab-btn" data-tab="tab-analysis">Analisis</button>
+        <button class="tab-btn" data-tab="tab-crud">CRUD Data</button>
+        <button class="tab-btn" data-tab="tab-dss">Tren &amp; DSS</button>
+      </div>
+
+      <!-- TAB 1: LAYERS & SUMMARY -->
+      <div class="tab-panel active" id="tab-layers">
+        <div class="card">
+          <h3>Ringkasan Periode <span id="stat-periode-badge" class="badge badge-green">2026-05</span></h3>
+          <div class="kpi-grid">
+            <div class="kpi-box">
+              <span class="kpi-label">Rata-rata Tempuh</span>
+              <strong id="kpi-wt">-</strong>
+              <small>menit</small>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">Curah Hujan</span>
+              <strong id="kpi-ch">-</strong>
+              <small>mm/bln</small>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">Jalan Rusak Aktif</span>
+              <strong id="kpi-rusak">-</strong>
+              <small>titik</small>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">PKS Aktif</span>
+              <strong id="kpi-pks">-</strong>
+              <small>pabrik</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Peta Dasar (Basemap)</h3>
+          <select id="basemap-select" class="input">
+            <option value="osm">OpenStreetMap Standard</option>
+            <option value="carto">CartoDB Positron (Bersih)</option>
+            <option value="esri">Esri World Imagery (Satelit)</option>
+          </select>
+        </div>
+
+        <div class="card">
+          <h3>Kontrol Layer Spasial</h3>
+          <div class="layer-list">
+            <label class="layer-item">
+              <input type="checkbox" id="chk-kecamatan" checked />
+              <span>Batas &amp; Zona Kecamatan (15 Kec.)</span>
+            </label>
+            <label class="layer-item">
+              <input type="checkbox" id="chk-roads" checked />
+              <span>Jaringan &amp; Kelas Jalan (OSM)</span>
+            </label>
+            <label class="layer-item">
+              <input type="checkbox" id="chk-pks" checked />
+              <span>Titik Lokasi PKS (Tujuan TBS)</span>
+            </label>
+            <label class="layer-item">
+              <input type="checkbox" id="chk-rusak" checked />
+              <span>Titik Laporan Jalan Rusak</span>
+            </label>
+            <label class="layer-item sub-option">
+              <input type="checkbox" id="chk-rusak-cumulative" checked />
+              <span>Tampilkan kumulatif s.d. periode aktif</span>
+            </label>
+            <label class="layer-item">
+              <input type="checkbox" id="chk-rute" />
+              <span>Rute Tercepat Kebun ke PKS (147 Rute)</span>
+            </label>
+            <label class="layer-item">
+              <input type="checkbox" id="chk-sentra" />
+              <span>Titik Sentra Kebun Sawit (101 Titik)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="card info-card">
+          <h3>Identitas &amp; Sumber Data</h3>
+          <p><strong>Kelompok IK-16</strong> (S1 Ilmu Komputer)<br />Kharisma Jaka Harum &amp; Elsy Aliffia Sirony Putri</p>
+          <p class="small-muted">CRS: WGS 84 (EPSG:4326) &bull; Analisis Jaringan: UTM 48S<br />
+          Sumber: BIG Ina-Geoportal, OSM Geofabrik, BPS Way Kanan [SIMULASI], PZ Cussons &amp; Citra Satelit, CHIRPS v3.0 UCSB, Rekap Berita Jalan Rusak Lokal.</p>
+        </div>
+      </div>
+
+      <!-- TAB 2: SPATIAL ANALYSIS -->
+      <div class="tab-panel" id="tab-analysis">
+        <div class="card">
+          <h3>1. Pencarian Rute Tercepat ke PKS</h3>
+          <p class="small-muted">Klik tombol di bawah lalu klik lokasi kebun mana saja pada peta untuk menghitung rute jaringan jalan (Dijkstra) menuju PKS terdekat pada periode <strong id="ana-periode-label">2026-05</strong>.</p>
+          <button id="btn-tool-route" class="btn btn-primary btn-full">Aktifkan Klik Peta: Cari Rute PKS</button>
+          <div id="route-result" class="result-box hidden"></div>
+        </div>
+
+        <div class="card">
+          <h3>2. Query Spasial Buffer / Radius</h3>
+          <p class="small-muted">Hitung jumlah PKS, sentra kebun sawit, dan titik jalan rusak dalam radius tertentu dari titik klik peta.</p>
+          <div class="form-row">
+            <label>Radius (km)</label>
+            <input type="number" id="buffer-radius-km" class="input" value="10" min="1" max="50" step="1" />
+          </div>
+          <button id="btn-tool-buffer" class="btn btn-secondary btn-full">Aktifkan Klik Peta: Query Radius</button>
+          <div id="buffer-result" class="result-box hidden"></div>
+        </div>
+
+        <div class="card">
+          <h3>3. Cek Titik dalam Wilayah (Point-in-Polygon)</h3>
+          <p class="small-muted">Klik tombol lalu klik peta untuk mengidentifikasi kecamatan dan statistik wilayah secara langsung dari database.</p>
+          <button id="btn-tool-pip" class="btn btn-outline btn-full">Aktifkan Klik Peta: Cek Kecamatan</button>
+          <div id="pip-result" class="result-box hidden"></div>
+        </div>
+
+        <button id="btn-clear-analysis" class="btn btn-ghost btn-full">Bersihkan Gambar Analisis di Peta</button>
+      </div>
+
+      <!-- TAB 3: CRUD DATA DINAMIS -->
+      <div class="tab-panel" id="tab-crud">
+        <div class="subtab-bar">
+          <button class="subtab-btn active" data-subtab="crud-rusak">Jalan Rusak</button>
+          <button class="subtab-btn" data-subtab="crud-pks">Titik PKS</button>
+          <button class="subtab-btn" data-subtab="crud-periode">Periode</button>
+        </div>
+
+        <!-- CRUD JALAN RUSAK -->
+        <div class="subtab-panel active" id="crud-rusak">
+          <div class="card">
+            <h3 id="rusak-form-title">Tambah Laporan Jalan Rusak</h3>
+            <form id="form-rusak">
+              <input type="hidden" id="rusak-id" />
+              <div class="form-grid-2">
+                <div>
+                  <label>Periode (YYYY-MM)</label>
+                  <input type="text" id="rusak-periode" class="input" value="2026-05" required pattern="\d{4}-\d{2}" />
+                </div>
+                <div>
+                  <label>Status Jalan</label>
+                  <select id="rusak-status" class="input">
+                    <option>Jalan Kabupaten</option>
+                    <option>Jalan Provinsi</option>
+                    <option>Jalan Nasional</option>
+                    <option>Jalan Poros Desa</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <label>Lokasi Ruas Jalan</label>
+                <input type="text" id="rusak-lokasi" class="input" placeholder="Contoh: Ruas Simpang Empat - Kasui" required />
+              </div>
+              <div class="form-row">
+                <label>Kondisi Kerusakan</label>
+                <input type="text" id="rusak-kondisi" class="input" placeholder="Contoh: Jalan berlubang parah tergenang air" required />
+              </div>
+              <div class="form-grid-2">
+                <div>
+                  <label>Keparahan</label>
+                  <select id="rusak-keparahan" class="input">
+                    <option value="Berat">Berat</option>
+                    <option value="Sedang">Sedang</option>
+                    <option value="Ringan">Ringan</option>
+                  </select>
+                </div>
+                <div>
+                  <label>Media / Sumber</label>
+                  <input type="text" id="rusak-media" class="input" value="Laporan WebGIS" required />
+                </div>
+              </div>
+              <div class="form-grid-2">
+                <div>
+                  <label>Longitude</label>
+                  <input type="number" step="any" id="rusak-lon" class="input" value="104.4850" required />
+                </div>
+                <div>
+                  <label>Latitude</label>
+                  <input type="number" step="any" id="rusak-lat" class="input" value="-4.6250" required />
+                </div>
+              </div>
+              <button type="button" id="btn-pick-rusak" class="btn btn-outline btn-full btn-sm">Pilih Titik di Peta (Auto-Kecamatan)</button>
+              <div class="btn-row">
+                <button type="submit" class="btn btn-primary">Simpan ke DB</button>
+                <button type="button" id="btn-cancel-rusak" class="btn btn-ghost hidden">Batal Edit</button>
+              </div>
+            </form>
+          </div>
+          <div class="card">
+            <h3>Daftar Laporan di Database (<span id="count-rusak-list">0</span>)</h3>
+            <div id="list-rusak" class="crud-list"></div>
+          </div>
+        </div>
+
+        <!-- CRUD PKS -->
+        <div class="subtab-panel" id="crud-pks">
+          <div class="card">
+            <h3 id="pks-form-title">Tambah Titik PKS Baru</h3>
+            <form id="form-pks">
+              <input type="hidden" id="pks-id" />
+              <div class="form-row">
+                <label>Nama Pabrik Kelapa Sawit (PKS)</label>
+                <input type="text" id="pks-nama" class="input" placeholder="Contoh: PKS Banjit Sejahtera" required />
+              </div>
+              <div class="form-grid-2">
+                <div>
+                  <label>Kapasitas (ton/jam)</label>
+                  <input type="number" id="pks-kap" class="input" value="30" min="5" max="150" required />
+                </div>
+                <div>
+                  <label>Sumber</label>
+                  <input type="text" id="pks-sumber" class="input" value="Simulasi Penambahan WebGIS" required />
+                </div>
+              </div>
+              <div class="form-grid-2">
+                <div>
+                  <label>Longitude</label>
+                  <input type="number" step="any" id="pks-lon" class="input" value="104.5100" required />
+                </div>
+                <div>
+                  <label>Latitude</label>
+                  <input type="number" step="any" id="pks-lat" class="input" value="-4.7900" required />
+                </div>
+              </div>
+              <button type="button" id="btn-pick-pks" class="btn btn-outline btn-full btn-sm">Pilih Titik di Peta (Auto-Kecamatan)</button>
+              <div class="btn-row">
+                <button type="submit" class="btn btn-primary">Simpan &amp; Hitung Ulang</button>
+                <button type="button" id="btn-cancel-pks" class="btn btn-ghost hidden">Batal Edit</button>
+              </div>
+            </form>
+          </div>
+          <div class="card">
+            <h3>Daftar PKS di Database (<span id="count-pks-list">0</span>)</h3>
+            <div id="list-pks" class="crud-list"></div>
+          </div>
+        </div>
+
+        <!-- CRUD PERIODE -->
+        <div class="subtab-panel" id="crud-periode">
+          <div class="card">
+            <h3>Kelola Periode Dinamis</h3>
+            <p class="small-muted">Minimal 5 periode harus tersedia (syarat proyek). Tambahkan periode baru (misal <code>2026-06</code>) untuk demo langsung.</p>
+            <button id="btn-open-demo-2" class="btn btn-primary btn-full">+ Input Periode Baru (Live Demo)</button>
+            <div id="list-periods" class="crud-list" style="margin-top:10px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: TREN & DSS -->
+      <div class="tab-panel" id="tab-dss">
+        <div class="card">
+          <h3>Grafik Tren Multi-Periode</h3>
+          <div class="form-row">
+            <label>Filter Wilayah</label>
+            <select id="trend-kec-select" class="input">
+              <option value="">Rata-rata Kab. Way Kanan (15 Kec.)</option>
+            </select>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="trendChart" height="210"></canvas>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Decision Support System (DSS)</h3>
+          <p class="small-muted"><strong>Masalah Nyata:</strong> Keterlambatan angkut TBS >24 jam akibat jalan rusak &amp; hujan deras menurunkan mutu sawit (naiknya Asam Lemak Bebas/ALB).</p>
+          <div id="dss-recommendations"></div>
+        </div>
+
+        <div class="card">
+          <h3>Peringkat Hambatan Kecamatan</h3>
+          <div id="dss-ranking-table"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAP AREA -->
+    <main class="map-container">
+      <button id="btn-toggle-sidebar" class="sidebar-toggle" title="Buka/Tutup Panel">&#9776;</button>
+
+      <!-- Simulation Warning Banner (Shown when P3 active or simulation data loaded) -->
+      <div id="simulasi-banner" class="simulasi-banner hidden">
+        DATA SIMULASI: Luas areal &amp; produksi kelapa sawit per kecamatan tahun 2026 menggunakan estimasi/simulasi (sesuai catatan Daftar Data IK-16).
+      </div>
+
+      <!-- Active Pick Mode Banner -->
+      <div id="pick-banner" class="pick-banner hidden">
+        <span id="pick-banner-text">Klik peta untuk memilih lokasi...</span>
+        <button id="btn-cancel-pick" class="btn btn-sm btn-ghost">Batal</button>
+      </div>
+
+      <div id="map"></div>
+
+      <!-- NORTH ARROW (ARAH UTARA) -->
+      <div class="north-arrow" title="Arah Utara (North)">
+        <svg viewBox="0 0 40 52" width="34" height="44">
+          <polygon points="20,4 32,38 20,30 8,38" fill="#14532d" stroke="#ffffff" stroke-width="1.5"/>
+          <polygon points="20,4 32,38 20,30" fill="#22c55e"/>
+          <text x="20" y="50" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">U</text>
+        </svg>
+      </div>
+
+      <!-- DYNAMIC CARTOGRAPHIC LEGEND -->
+      <div class="map-legend" id="map-legend">
+        <div class="legend-header">
+          <span class="legend-badge" id="legend-mode-badge">P4</span>
+          <strong id="legend-title">Zona Waktu Tempuh TBS</strong>
+        </div>
+        <div id="legend-items" class="legend-items"></div>
+        <div class="legend-meta" id="legend-meta"></div>
+      </div>
+
+      <!-- TIME SLIDER BAR -->
+      <div class="time-slider-bar">
+        <button id="btn-play-slider" class="play-btn" title="Putar Animasi Waktu">&#9654;</button>
+        <div class="slider-main">
+          <div class="slider-top">
+            <span>Slider Runtun Waktu (<strong id="slider-total-periods">5</strong> Periode):</span>
+            <strong id="slider-current-label" class="period-pill">2026-05</strong>
+          </div>
+          <input type="range" id="time-slider" min="0" max="4" value="4" step="1" />
+          <div class="slider-ticks" id="slider-ticks"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- MODAL: INPUT PERIODE DINAMIS BARU (DEMO LIVE WEBGIS) -->
+  <div id="modal-demo" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div>
+          <h2>Input Periode Dinamis Baru (Demo Live WebGIS)</h2>
+          <p class="small-muted">Masukkan curah hujan CHIRPS bulanan (mm/bulan) per kecamatan &amp; laporan jalan rusak baru. Sistem akan menyimpan ke database SQLite dan menghitung ulang waktu tempuh jaringan jalan secara otomatis.</p>
+        </div>
+        <button class="modal-close" data-close="modal-demo">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="demo-toolbar">
+          <button type="button" id="btn-fill-demo-2026-06" class="btn btn-secondary">Isi Template Data Uji 2026-06 (CHIRPS + 5 Jalan Rusak)</button>
+          <label class="btn btn-outline file-btn">
+            Unggah CSV CHIRPS
+            <input type="file" id="csv-chirps-upload" accept=".csv" hidden />
+          </label>
+        </div>
+
+        <form id="form-periode-dinamis">
+          <div class="form-grid-3">
+            <div>
+              <label>Periode Baru (YYYY-MM)</label>
+              <input type="text" id="demo-periode" class="input" value="2026-06" required pattern="\d{4}-\d{2}" />
+            </div>
+            <div>
+              <label>Sumber Data</label>
+              <input type="text" id="demo-sumber" class="input" value="CHIRPS v3.0 (UCSB) &amp; Berita Lokal" required />
+            </div>
+            <div class="checkbox-align">
+              <label><input type="checkbox" id="demo-is-simulasi" /> Tandai sebagai SIMULASI</label>
+            </div>
+          </div>
+
+          <h4>1. Curah Hujan Bulanan per Kecamatan (mm/bulan)</h4>
+          <div id="demo-chirps-grid" class="chirps-grid"></div>
+
+          <div class="demo-rusak-header">
+            <h4>2. Laporan Jalan Rusak Baru Periode Ini (<span id="demo-rusak-count">0</span> titik)</h4>
+            <button type="button" id="btn-add-demo-rusak-row" class="btn btn-sm btn-outline">+ Tambah Titik Jalan Rusak</button>
+          </div>
+          <div id="demo-rusak-list" class="demo-rusak-list"></div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-ghost" data-close="modal-demo">Batal</button>
+            <button type="submit" class="btn btn-primary">Simpan Periode Baru &amp; Perbarui Peta</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: GALERI 5 PETA LAYOUT WAJIB (P1-P5) -->
+  <div id="modal-gallery" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <h2>Kelengkapan 5 Peta Wajib QGIS Layout (P1–P5)</h2>
+          <p class="small-muted">Setiap peta dilengkapi satuan, sumber data, tahun/periode, metode klasifikasi, skala, dan arah utara sesuai ketentuan UAS/Presentasi SIG.</p>
+        </div>
+        <button class="modal-close" data-close="modal-gallery">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="/static/js/app.js"></script>
+  <script src="/static/js/analysis.js"></script>
+  <script src="/static/js/crud.js"></script>
+  <script src="/static/js/charts_dss.js"></script>
+</body>
+</html>

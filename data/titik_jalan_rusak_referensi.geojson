@@ -1,0 +1,485 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "periode": "2026-06",
+        "lokasi": "Jalinsum SP3 Kampung Umpu Kencana",
+        "kecamatan": "Blambangan Umpu",
+        "status_jalan": "Jalan Nasional",
+        "kondisi": "Lubang bekas galian perbaikan di Jalinsum dibiarkan menganga, memicu rentetan kecelakaan pengendara motor",
+        "tanggal_berita": "18 September 2026",
+        "media": "Liputan6.com",
+        "judul_berita": "Lubang Bekas Perbaikan Jalan di Way Kanan Picu Kecelakaan",
+        "link_berita": "https://www.liputan6.com/regional/read/8294813/lubang-bekas-perbaikan-jalan-di-way-kanan-picu-kecelakaan",
+        "longitude": 104.474006,
+        "latitude": -4.502044
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.474006,
+          -4.502044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "periode": "2026-06",
+        "lokasi": "Jalan Poros Desa Karangan",
+        "kecamatan": "Bumi Agung",
+        "status_jalan": "Jalan Kabupaten",
+        "kondisi": "Rusak bertahun-tahun berlubang dan licin rawan kecelakaan anak sekolah, warga gotong royong swadaya menimbun",
+        "tanggal_berita": "04 Agustus 2026",
+        "media": "Liputan6.com",
+        "judul_berita": "Dua Kali Ganti Presiden, Jalan Rusak Lampung Tidak Tersentuh Perbaikan",
+        "link_berita": "https://www.liputan6.com/regional/read/8261773/dua-kali-ganti-presiden-jalan-rusak-lampung-tidak-tersentuh-perbaikan",
+        "longitude": 104.606595,
+        "latitude": -4.335084
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.606595,
+          -4.335084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "periode": "2026-06",
+        "lokasi": "Ruas Kasui Pasar (Donomulyo - Simpang Banjit)",
+        "kecamatan": "Kasui",
+        "status_jalan": "Jalan Kabupaten",
+        "kondisi": "Rusak parah sepanjang 2 km berlubang dan berbatu, truk hasil bumi tersangkut, warga patungan Rp 8 juta cor beton mandiri",
+        "tanggal_berita": "22 Juli 2026",
+        "media": "IDN Times Lampung",
+        "judul_berita": "Lelah Menunggu, Warga Way Kanan Pilih Patungan Swadaya Cor Jalan Rusak",
+        "link_berita": "https://lampung.idntimes.com/news/lampung/lelah-menunggu-warga-way-kanan-pilih-patungan-swadaya-cor-jalan-rusak-00-5h6fh-q29n2s",
+        "longitude": 104.461356,
+        "latitude": -4.708741
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.461356,
+          -4.708741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "periode": "2026-04",
+        "lokasi": "Ruas Kasui - Air Ringkih (Gunung Sari)",
+        "kecamatan": "Rebang Tangkas",
+        "status_jalan": "Jalan Provinsi",
+        "kondisi": "Rusak parah dan berbatu selama 15 tahun tanpa perbaikan sebelum rekonstruksi rigid beton oleh Pemprov Lampung",
+        "tanggal_berita": "15 April 2026",
+        "media": "Lampost.co",
+        "judul_berita": "Gubernur Tegaskan Pembangunan Jalan harus Sesuai Spesifikasi",
+        "link_berita": "https://lampost.co/lampung/gubernur-tegaskan-pembangunan-jalan-harus-sesuai-spesifikasi",
+        "longitude": 104.335162,
+        "latitude": -4.641447
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.335162,
+          -4.641447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "periode": "2026-03",
+        "lokasi": "Ruas Baradatu - Banjit (Simpang Neki)",
+        "kecamatan": "Banjit",
+        "status_jalan": "Jalan Kabupaten",
+        "kondisi": "Berlubang dalam dan menyerupai kubangan air saat hujan, lebih dari 10 tahun rusak belum tersentuh penanganan mantap",
+        "tanggal_berita": "2024 - 2026",
+        "media": "RRI Way Kanan",
+        "judul_berita": "Jalan di Banjit Way Kanan Rusak, Warga Keluhkan Lubang dan Genangan Air",
+        "link_berita": "https://rri.co.id/waykanan/regional/2292095/jalan-di-banjit-way-kanan-rusak-warga-keluhkan-lubang-dan-genangan-air",
+        "longitude": 104.49819,
+        "latitude": -4.828896
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.49819,
+          -4.828896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "periode": "2026-06",
+        "lokasi": "Jalan Poros Kampung Rebang Tinggi",
+        "kecamatan": "Banjit",
+        "status_jalan": "Jalan Poros Desa",
+        "kondisi": "Jalan berlubang parah menghambat mobilitas hasil perkebunan, 500 orang gabungan TNI dan warga gotong royong perbaikan",
+        "tanggal_berita": "16 Juli 2026",
+        "media": "RRI Way Kanan",
+        "judul_berita": "500 Personel dan Warga Perbaiki Jalan Rusak di Banjit",
+        "link_berita": "https://rri.co.id/waykanan/regional/2574955/500-personel-dan-warga-perbaiki-jalan-rusak-di-banjit",
+        "longitude": 104.46548,
+        "latitude": -4.779157
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.46548,
+          -4.779157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "periode": "2026-06",
+        "lokasi": "Jalan Poros Kampung Bali Sadhar Utara",
+        "kecamatan": "Banjit",
+        "status_jalan": "Jalan Poros Desa",
+        "kondisi": "Rusak berlubang dan licin saat musim hujan, dilakukan aksi gotong royong penimbunan bersama Polsek Banjit dan TNI",
+        "tanggal_berita": "23 Juni 2026",
+        "media": "JAPOS.co",
+        "judul_berita": "Polsek Banjit Bersama Pemkab Way Kanan dan TNI Gotong Royong Timbun Jalan Rusak",
+        "link_berita": "https://www.japos.co/2026/06/23/polsek-banjit-bersama-pemkab-way-kanan-dan-tni-gotong-royong-timbun-jalan-rusak/",
+        "longitude": 104.494608,
+        "latitude": -4.759012
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.494608,
+          -4.759012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "periode": "2026-05",
+        "lokasi": "Ruas Bumiharjo - Pakuan Ratu",
+        "kecamatan": "Bahuga",
+        "status_jalan": "Jalan Provinsi",
+        "kondisi": "Ambles dan rusak parah akibat tergerus aliran Sungai Way Umpu pada beberapa titik, ditangani darurat timbunan batu base",
+        "tanggal_berita": "2024 - 2026",
+        "media": "Lampost.co",
+        "judul_berita": "Pemprov akan Tangani Kerusakan Ruas Jalan Bumiharjo-Pakuan Ratu",
+        "link_berita": "https://lampost.co/lampung/pemprov-akan-tangani-kerusakan-ruas-jalan-bumiharjo-pakuan-ratu/",
+        "longitude": 104.645632,
+        "latitude": -4.335978
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.645632,
+          -4.335978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "periode": "2026-02",
+        "lokasi": "Ruas Karang Agung - Pakuan Ratu - Mesir Ilir",
+        "kecamatan": "Pakuan Ratu",
+        "status_jalan": "Jalan Provinsi",
+        "kondisi": "Lebih dari 10 tahun rusak parah dan berlumpur menyerupai kubangan sawah, menghambat hasil komoditas sawit dan karet",
+        "tanggal_berita": "2019 - 2026",
+        "media": "Kupas Tuntas",
+        "judul_berita": "Sudah 10 Tahun Tidak Pernah Diperbaiki, Warga Kecamatan Pakuan Ratu Way Kanan Keluhkan Jalan Rusak dan Berlumpur",
+        "link_berita": "https://kupastuntas.co/2019/01/25/sudah-10-tahun-tidak-pernah-diperbaiki-warga-kecamatan-pakuan-ratu-way-kanan-keluhkan-jalan-rusak-dan-berlumpur",
+        "longitude": 104.687593,
+        "latitude": -4.323239
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.687593,
+          -4.323239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "periode": "2026-03",
+        "lokasi": "Jalan Poros Kampung Banjar Sakti Menuju Banjit",
+        "kecamatan": "Gunung Labuhan",
+        "status_jalan": "Jalan Kabupaten",
+        "kondisi": "Ambruk dan putus total selama 4 tahun akibat gorong-gorong jebol tergerus arus air, ditinjau Wakil Bupati Way Kanan",
+        "tanggal_berita": "2023 - 2024",
+        "media": "iNews Way Kanan",
+        "judul_berita": "Dinas PUPR Way Kanan dan Uspika Gunung Labuhan Tinjau Jalan Ambruk di Banjar Sakti",
+        "link_berita": "https://waykanan.inews.id/read/395951/dinas-pupr-way-kanan-dan-uspika-gunung-labuhan-tinjau-jalan-ambruk-di-banjar-sakti",
+        "longitude": 104.56641,
+        "latitude": -4.798581
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.56641,
+          -4.798581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "periode": "2026-01",
+        "lokasi": "Jalan Datu, Tiuh Balak Pasar",
+        "kecamatan": "Baradatu",
+        "status_jalan": "Jalan Lingkungan",
+        "kondisi": "Rusak parah berlubang dalam 20-30 cm tergenang air seperti kolam ikan, mengganggu akses perniagaan pasar dan warga",
+        "tanggal_berita": "12 Januari 2026",
+        "media": "Teropong Indonesia News",
+        "judul_berita": "Jalan Rusak Parah di Jalan Datu, Tiuh Balak Pasar Baradatu, Warga Keluhkan Jalan Rasa Kolam Ikan",
+        "link_berita": "https://www.teropongindonesianews.com/2026/01/12/jalan-rusak-parah-di-jalan-datu-tiuh-balak-pasar-baradatu-warga-keluhkan-jalan-rasa-kolam-ikan/",
+        "longitude": 104.544038,
+        "latitude": -4.728171
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.544038,
+          -4.728171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "periode": "2026-03",
+        "lokasi": "Ruas Jalan Provinsi Samping SPBU Gunung Katun",
+        "kecamatan": "Baradatu",
+        "status_jalan": "Jalan Provinsi",
+        "kondisi": "Badan jalan berlubang dan bergelombang di jalur persimpangan utama SPBU menuju perkampungan Ujan Mas",
+        "tanggal_berita": "2024 - 2026",
+        "media": "RRI Way Kanan",
+        "judul_berita": "Warga Minta Jalan Provinsi di Gunung Katun Segera Diperbaiki",
+        "link_berita": "https://rri.co.id/waykanan/regional/2866128/warga-minta-jalan-provinsi-di-gunung-katun-segera-diperbaiki",
+        "longitude": 104.545288,
+        "latitude": -4.643107
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.545288,
+          -4.643107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "periode": "2026-04",
+        "lokasi": "Ruas Jalan Way Tuba - Karya Jaya",
+        "kecamatan": "Blambangan Umpu",
+        "status_jalan": "Jalan Kabupaten",
+        "kondisi": "Rusak parah berlubang dan aspal terkelupas, menghambat mobilitas transportasi warga petani karet dan anak sekolah",
+        "tanggal_berita": "2024 - 2026",
+        "media": "RRI Way Kanan",
+        "judul_berita": "Warga Way Kanan Keluhkan Jalan Way Tuba-Karya Jaya Rusak",
+        "link_berita": "https://rri.co.id/waykanan/regional/2529641/warga-way-kanan-keluhkan-jalan-way-tuba-karya-jaya-rusak",
+        "longitude": 104.42407,
+        "latitude": -4.397355
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.42407,
+          -4.397355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "periode": "2026-01",
+        "lokasi": "Ruas Jalan Provinsi Way Tuba - Bahuga",
+        "kecamatan": "Bumi Agung",
+        "status_jalan": "Jalan Provinsi",
+        "kondisi": "Rusak berat berlubang, berdebu tebal saat kemarau dan licin saat hujan, disorot anggota DPRD Provinsi Lampung Sahdana",
+        "tanggal_berita": "08 April 2021",
+        "media": "Warta Reformasi",
+        "judul_berita": "Jalan Way Tuba - Bahuga Rusak Parah, Anggota DPRD Provinsi Lampung Sahdana Minta Segera Diperbaiki",
+        "link_berita": "https://www.wartareformasi.com/2021/04/08/jalan-way-tuba-bahuga-rusak-parah-anggota-dprd-provinsi-lampung-sahdana-minta-segera-diperbaiki/",
+        "longitude": 104.520004,
+        "latitude": -4.380006
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.520004,
+          -4.380006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "periode": "2026-05",
+        "lokasi": "Jalan Poros Kampung Srinumpi",
+        "kecamatan": "Bumi Agung",
+        "status_jalan": "Jalan Poros Kampung",
+        "kondisi": "Berlubang parah dan licin, warga bersama Babinsa Koramil TNI bergotong royong menimbun batu sabes dan meratakan jalan",
+        "tanggal_berita": "2023 - 2024",
+        "media": "Lampost.co",
+        "judul_berita": "Warga dan Babinsa Gotong Royong Perbaiki Jalan Kampung Srinumpi",
+        "link_berita": "https://lampost.co/lampung/warga-dan-babinsa-gotong-royong-perbaiki-jalan-kampung-srinumpi/",
+        "longitude": 104.428645,
+        "latitude": -4.327183
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.428645,
+          -4.327183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "periode": "2026-05",
+        "lokasi": "Jalan Kabupaten Kecamatan Negeri Besar",
+        "kecamatan": "Negeri Besar",
+        "status_jalan": "Jalan Kabupaten",
+        "kondisi": "10 tahun rusak parah, berlubang dan nyaris ambrol di dekat jurang, warga menimbun jalan secara mandiri",
+        "tanggal_berita": "01 Februari 2024",
+        "media": "Tribunnews Lampung",
+        "judul_berita": "Jalan Kabupaten di Negeri Besar Way Kanan 10 Tahun Rusak Parah",
+        "link_berita": "https://lampung.tribunnews.com/2024/02/01/jalan-kabupaten-di-negeri-besar-way-kanan-10-tahun-rusak-parah",
+        "longitude": 104.941841,
+        "latitude": -4.459094
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.941841,
+          -4.459094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "periode": "2026-02",
+        "lokasi": "Koridor Negara Batin - Pakuan Ratu",
+        "kecamatan": "Negara Batin",
+        "status_jalan": "Jalan Provinsi",
+        "kondisi": "Rusak menahun berlubang parah dan berkubang lumpur saat hujan, jalur distribusi logistik dan perkebunan sawit terhambat",
+        "tanggal_berita": "2024",
+        "media": "Radar Lampung",
+        "judul_berita": "Tidak Kunjung Diperbaiki, Jalan Rusak Di Way Kanan Makin Memburuk",
+        "link_berita": "https://radarlampung.co.id/read/rlo-1245/tidak-kunjung-diperbaiki-jalan-rusak-di-way-kanan-makin-membur",
+        "longitude": 104.855054,
+        "latitude": -4.355647
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.855054,
+          -4.355647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "periode": "2026-05",
+        "lokasi": "Kompleks Perkantoran Pemkab Way Kanan",
+        "kecamatan": "Blambangan Umpu",
+        "status_jalan": "Jalan Lingkungan",
+        "kondisi": "Rusak berlubang dan berdebu akibat lalu lalang angkutan bertonase tinggi dan minim pemeliharaan berkala",
+        "tanggal_berita": "08 Oktober 2020",
+        "media": "Harian Pilar",
+        "judul_berita": "Jalan Perkantoran Pemkab Waykanan Rusak Parah",
+        "link_berita": "https://www.harianpilar.com/2020/10/08/jalan-perkantoran-pemkab-waykanan-rusak-parah/",
+        "longitude": 104.536147,
+        "latitude": -4.515176
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.536147,
+          -4.515176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 19,
+        "periode": "2026-05",
+        "lokasi": "Jalan Poros Kampung Lembasung ke Pemkab Way Kanan",
+        "kecamatan": "Blambangan Umpu",
+        "status_jalan": "Jalan Poros Desa",
+        "kondisi": "Rusak parah berlubang menyulitkan aktivitas warga dan aparatur desa, Kepala Kampung berinisiatif menimbun mandiri",
+        "tanggal_berita": "2022 - 2024",
+        "media": "Lampung One",
+        "judul_berita": "Akses Jalan ke Pemkab Way Kanan Rusak Parah, Kakam Lembasung Inisiatif Perbaiki Sendiri",
+        "link_berita": "https://lampungone.co/akses-jalan-ke-pemkab-way-kanan-rusak-parah-kakam-lembasung-inisiatif-perbaiki-sendiri/",
+        "longitude": 104.518406,
+        "latitude": -4.497394
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.518406,
+          -4.497394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 20,
+        "periode": "2026-02",
+        "lokasi": "Jalan Poros Kampung Kali Papan",
+        "kecamatan": "Negeri Agung",
+        "status_jalan": "Jalan Poros Desa",
+        "kondisi": "Rusak parah puluhan tahun, menyerupai kubangan lumpur merah saat musim hujan dan berdebu tebal saat kemarau",
+        "tanggal_berita": "2024",
+        "media": "Kabar24.id",
+        "judul_berita": "Viral Warga Way Kanan Lampung Keluhkan Jalan Rusak Parah Puluhan Tahun",
+        "link_berita": "https://www.kabar24.id/trending/1472375791/viral-warga-way-kanan-lampung-keluhkan-jalan-rusak-parah-puluhan-tahun",
+        "longitude": 104.643142,
+        "latitude": -4.611995
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.643142,
+          -4.611995
+        ]
+      }
+    }
+  ]
+}
