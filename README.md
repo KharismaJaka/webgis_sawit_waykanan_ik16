@@ -2,7 +2,7 @@
 
 > **Project Akhir Sistem Informasi Geografis (SIG) — S1 Ilmu Komputer**  
 > **Kelompok:** IK-16  
-> **Anggota:** Kharisma Jaka Harum & Elsy Aliffia Sirony Putri  
+> **Anggota:** Kharisma Jaka Harum, Elsy Aliffia Sirony Putri, & M. Zhafiq Aindillah Sani  
 > **Wilayah Studi:** Kabupaten Way Kanan, Provinsi Lampung (15 Kecamatan)  
 > **Unit Analisis:** Kecamatan  
 

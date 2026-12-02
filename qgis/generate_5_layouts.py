@@ -252,7 +252,7 @@ def main():
         proj1, "P1",
         "P1: PETA LOKASI STUDI\nKABUPATEN WAY KANAN",
         "Unit Analisis: 15 Kecamatan",
-        "Kelompok IK-16 (S1 Ilmu Komputer)\nKharisma Jaka Harum & Elsy Aliffia S. P.\nSatuan: Nama Kecamatan (Nominal)\nKlasifikasi: Simbol Tunggal\nTahun: 2026 | CRS: WGS 84\nSumber: BIG Ina-Geoportal (2026)",
+        "Kelompok IK-16 (S1 Ilmu Komputer)\nKharisma Jaka H., Elsy Aliffia S. P., M. Zhafiq A. S.\nSatuan: Nama Kecamatan (Nominal)\nKlasifikasi: Simbol Tunggal\nTahun: 2026 | CRS: WGS 84\nSumber: BIG Ina-Geoportal (2026)",
         [kab1, kec1], kec1
     )
     export_layout(ly1, "P1_Peta_Lokasi_Studi_Way_Kanan")
