@@ -6,7 +6,7 @@
 > **Wilayah Studi:** Kabupaten Way Kanan, Provinsi Lampung (15 Kecamatan)  
 > **Unit Analisis:** Kecamatan  
 
-**Link Hosting Publik:** `_[Isi link hasil deploy Render/Railway/Koyeb Anda setelah deploy]_`  
+**Link Hosting Publik:** https://webgis-sawit-waykanan-ik16.vercel.app  
 **Link Repository GitHub:** https://github.com/KharismaJaka/webgis_sawit_waykanan_ik16
 
 ---
