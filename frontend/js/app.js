@@ -81,12 +81,15 @@ function setPickMode(type, bannerText, callback) {
   window.SIG.pickMode = { type, callback };
   document.getElementById('pick-banner-text').textContent = bannerText;
   document.getElementById('pick-banner').classList.remove('hidden');
+  document.body.classList.add('pick-active');
   document.getElementById('map').style.cursor = 'crosshair';
+  if (window.SIG.map) window.SIG.map.closePopup();
 }
 
 function clearPickMode() {
   window.SIG.pickMode = null;
   document.getElementById('pick-banner').classList.add('hidden');
+  document.body.classList.remove('pick-active');
   document.getElementById('map').style.cursor = '';
 }
 

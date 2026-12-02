@@ -517,6 +517,16 @@ label { display: block; font-size: 11px; font-weight: 600; color: #475569; margi
 .toast.success { background: #15803d; }
 .toast.error { background: #dc2626; }
 
+/* Saat mode pilih titik di peta aktif, jaga kursor tetap tanda tambah (+) di atas poligon/jalan dan cegah popup menghalangi klik */
+body.pick-active #map,
+body.pick-active #map .leaflet-grab,
+body.pick-active #map .leaflet-interactive {
+  cursor: crosshair !important;
+}
+body.pick-active #map .leaflet-interactive {
+  pointer-events: none !important;
+}
+
 @media (max-width: 960px) {
   .brand .subtitle, .map-mode-switcher { display: none; }
   .sidebar { position: absolute; height: 100%; }
